@@ -16,7 +16,7 @@ public static final class OperatorConstants {
   }
   
   /**facts about the kraken x44 motor itself. */
-public static final class krakenx44 {
+public static final class KrakenX44 {
   //top speed with nothing attached, from the motor's spec sheet.
   public static final double FREE_SPEED_RPM = 7758;
   // the same speed in rotations per second.
@@ -37,7 +37,7 @@ public static final double SUPPLY_CURRENT_LIMIT_AMPS = 30;
 
 // ---- Speed control (slot 0) ----
 // kV: volts needed per rotation per second. 12 volts should give free speed.
-public static final double VELOCITY_KV = 12.0 / krakenx44.FREE_SPEED_RPS;
+public static final double VELOCITY_KV = 12.0 / KrakenX44.FREE_SPEED_RPS;
 // kP: extra volts for each rotation per second we are too slow
 public static final double VELOCITY_KP = 0.1;
 // The speed the "set value" button asks for.
@@ -54,7 +54,7 @@ public static final double POSITION_KP = 5.0;
 // kD: volts for each rotation per second of error, which damps overshoot.
 public static final double POSITION_KD = 0.1;
 // kV: same meaning as above. It helps the motor follow the planned motion.
-public static final double POSITION_KV = 12.0 / krakenx44.FREE_SPEED_RPS;
+public static final double POSITION_KV = 12.0 / KrakenX44.FREE_SPEED_RPS;
 
 // Motion Magic plans a smooth move. These set how fast and how hard it moves.
 public static final double CRUISE_VELOCITY_RPS = 20; // top speed during a move 
